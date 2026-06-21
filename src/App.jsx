@@ -27,9 +27,9 @@ function formatDuration(seconds) {
 }
 
 function answerInstruction(count) {
-  if (count === 1) return 'Zaznacz jedną odpowiedź.'
-  if (count > 1 && count < 5) return `Zaznacz ${count} odpowiedzi.`
-  return `Zaznacz ${count} odpowiedzi.`
+  if (count === 1) return ''
+  if (count > 1 && count < 5) return ``
+  return ``
 }
 
 function App() {
@@ -148,12 +148,8 @@ function App() {
     return (
       <main className="shell">
         <section className="hero">
-          <span className="eyebrow">Ruralistyka</span>
           <h1>Egzamin Ruralistyka</h1>
-          <p>
-            {QUESTIONS.length} pytań z PDF-a egzaminacyjnego. Zamiast samych
-            oznaczeń A-D wybierasz bezpośrednio pełną treść odpowiedzi.
-            Podejścia i historia są zapisywane tylko w localStorage przeglądarki.
+          <p>42 pytania z bazy
           </p>
           <div className="hero-actions">
             <button className="primary large" onClick={startQuiz}>
